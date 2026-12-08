@@ -22,8 +22,6 @@ These days I split my time between business banking web apps at work and side pr
 ## 🧰 &nbsp;My toolbox
  
 [![My toolbox](https://skillicons.dev/icons?i=ts,js,react,angular,vue,webpack,vite,py,fastapi,java,spring,sass,&perline=6)](https://skillicons.dev)
- 
-&nbsp;
 
 ## ☎️ &nbsp;Contacts
 
