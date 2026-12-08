@@ -26,3 +26,5 @@ These days I split my time between business banking web apps at work and side pr
 ## ☎️ &nbsp;Contacts
 
 [LinkedIn](https://linkedin.com/in/batizhamal-rauiya-7368061b1) · [batizhamal@gmail.com](mailto:batizhamal@gmail.com)
+
+<sub><sup>Template by CyrisXD</sup></sub>
