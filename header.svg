@@ -45,7 +45,7 @@
     .dot { animation: pulse 2s ease-in-out infinite; transform-origin: 64px 56px; }
     @keyframes pulse { 50% { opacity: .35; } }
     .float { animation: float 6s ease-in-out infinite alternate; }
-    @keyframes float { to { transform: translateY(-8px); } }
+    @keyframes float { to { transform: translateY(8px); } }
     .rise { animation: rise .9s ease-out both; }
     .r2 { animation-delay: .15s; }
     .r3 { animation-delay: .3s; }
