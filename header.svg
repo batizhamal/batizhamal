@@ -30,7 +30,7 @@
     .orb2 { animation: drift2 18s ease-in-out infinite alternate; }
     @keyframes drift1 { to { transform: translate(140px, 40px); } }
     @keyframes drift2 { to { transform: translate(-160px, -30px); } }
-    .line { opacity: 0; animation: cycle 16s infinite; }
+    .line { opacity: 0; animation: cycle 12s infinite; }
     .l1 { animation-delay: 4s; }
     .l2 { animation-delay: 8s; }
     .l3 { animation-delay: 12s; }
