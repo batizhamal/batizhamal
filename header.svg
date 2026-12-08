@@ -76,7 +76,7 @@
     <g fill="#f4f4f5">
       <text class="line l1" x="92" y="222">building fintech web apps<tspan class="cursor" fill="#34d399"> ▌</tspan></text>
       <text class="line l2" x="92" y="222">expertise in React, Angular<tspan class="cursor" fill="#34d399"> ▌</tspan></text>
-      <text class="line l3" x="92" y="222">shipping micro-frontends and UI component libraries<tspan class="cursor" fill="#34d399"> ▌</tspan></text>
+      <text class="line l3" x="92" y="222">shipping micro-frontend<br/> and UI component libraries<tspan class="cursor" fill="#34d399"> ▌</tspan></text>
       <text class="line l4" x="92" y="222">experimenting with AI agents<tspan class="cursor" fill="#34d399"> ▌</tspan></text>
     </g>
   </g>
