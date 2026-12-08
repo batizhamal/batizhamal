@@ -75,7 +75,7 @@
     <text x="66" y="222" fill="#34d399">❯</text>
     <g fill="#f4f4f5">
       <text class="line l1" x="92" y="222">building fintech web apps<tspan class="cursor" fill="#34d399"> ▌</tspan></text>
-      <text class="line l2" x="92" y="222">expertise in React, Angular<tspan class="cursor" fill="#34d399"> ▌</tspan></text>
+      <text class="line l2" x="92" y="222">expertise in React, Angular, Vue<tspan class="cursor" fill="#34d399"> ▌</tspan></text>
       <text class="line l3" x="92" y="222">
         shipping micro-frontends
         <tspan x="92" dy="28">and UI component libraries</tspan><tspan class="cursor" fill="#34d399"> ▌</tspan>
